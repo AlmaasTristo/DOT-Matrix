@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "author": "Almaas Tristo",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-mega", "id": "mega", "top": 77.4, "left": -22.8, "attrs": {} },
+    {
+      "type": "wokwi-max7219-matrix",
+      "id": "matrix1",
+      "top": -66.6,
+      "left": 26.64,
+      "attrs": { "chain": "4" }
+    }
+  ],
+  "connections": [
+    [ "matrix1:CLK", "mega:52", "blue", [ "h28.8", "v230.4", "h-67.2", "v18.1" ] ],
+    [ "matrix1:CS", "mega:53", "cyan", [ "h48", "v258.1" ] ],
+    [ "matrix1:DIN", "mega:51", "gold", [ "h9.6", "v258.2" ] ],
+    [ "matrix1:GND", "mega:GND.1", "black", [ "h19.2", "v105.6", "h-288" ] ],
+    [ "mega:5V.2", "matrix1:V+", "red", [ "v1", "h55", "v-134.4" ] ]
+  ],
+  "dependencies": {}
+}
